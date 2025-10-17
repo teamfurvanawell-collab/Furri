@@ -1,0 +1,35 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>FurvanaWell — Meet Furri</title>
+  <style>
+    body{font-family:Inter,system-ui,Arial;margin:0;background:#f7fafc;color:#111}
+    header{padding:48px 16px;text-align:center;background:white;border-bottom:1px solid #eee}
+    h1{margin:0;font-size:32px}
+    p.lead{color:#4b5563;max-width:680px;margin:12px auto 0}
+    main{padding:24px 16px;max-width:900px;margin:0 auto}
+    .card{background:white;border:1px solid #eee;border-radius:16px;padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.04)}
+    code{background:#f3f4f6;padding:2px 6px;border-radius:6px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Furri — Your Pet Wellness Pawsistant</h1>
+    <p class="lead">Friendly tips, general guidance, and red‑flag triage for dogs, cats, birds, reptiles, fish, rabbits, and more. Not a substitute for a veterinarian.</p>
+  </header>
+  <main>
+    <div class="card">
+      <h2>Try it</h2>
+      <p>The chat widget appears in the bottom‑right corner. Ask a question like <em>“Tick found on my dog — what should I do?”</em></p>
+      <pre><code>&lt;div id="furri-widget"&gt;&lt;/div&gt;
+&lt;script src="/furri-widget.iife.js" data-api="http://localhost:8000" data-mount-id="furri-widget"&gt;&lt;/script&gt;</code></pre>
+    </div>
+  </main>
+
+  <div id="furri-widget"></div>
+  <script src="/furri-widget.iife.js" data-api="http://localhost:8000" data-mount-id="furri-widget"></script>
+</body>
+</html>

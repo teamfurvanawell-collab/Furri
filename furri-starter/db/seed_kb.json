@@ -1,0 +1,96 @@
+[
+  {
+    "doc_id": "food-blueberries-dogs",
+    "species": [
+      "dog"
+    ],
+    "life_stage": [
+      "puppy",
+      "adult",
+      "senior"
+    ],
+    "topics": [
+      "nutrition",
+      "safety"
+    ],
+    "region": [
+      "US"
+    ],
+    "risk_level": "low",
+    "content": "Blueberries are generally safe for most dogs in small portions. Wash well; offer a few as treats. Avoid syrups/xylitol. Stop if diarrhea or allergies."
+  },
+  {
+    "doc_id": "bird-parrot-enrichment",
+    "species": [
+      "bird"
+    ],
+    "topics": [
+      "enrichment",
+      "behavior"
+    ],
+    "region": [
+      "US"
+    ],
+    "risk_level": "low",
+    "content": "Parrots need daily mental stimulation: foraging toys, shred-safe paper, rotating perches, supervised out-of-cage time. Avoid zinc/lead objects; no Teflon fumes."
+  },
+  {
+    "doc_id": "reptile-uvb-basics",
+    "species": [
+      "reptile"
+    ],
+    "topics": [
+      "husbandry",
+      "lighting"
+    ],
+    "region": [
+      "US"
+    ],
+    "risk_level": "medium",
+    "content": "Many diurnal reptiles require UVB (5\u201312% depending on species). Replace bulbs every 6\u201312 months, provide basking gradient, and measure with a UV index meter when possible."
+  },
+  {
+    "doc_id": "fish-water-quality",
+    "species": [
+      "fish"
+    ],
+    "topics": [
+      "water",
+      "triage"
+    ],
+    "region": [
+      "US"
+    ],
+    "risk_level": "medium",
+    "content": "Check ammonia/nitrite (0 ppm), nitrates <40 ppm, stable temperature per species, dechlorinate tap water, and perform 25% weekly water changes. Rapid gill movement or gasping can be urgent."
+  },
+  {
+    "doc_id": "smallmammal-rabbit-diet",
+    "species": [
+      "rabbit"
+    ],
+    "topics": [
+      "nutrition"
+    ],
+    "region": [
+      "US"
+    ],
+    "risk_level": "medium",
+    "content": "Adult rabbits: unlimited hay (timothy/orchard), measured pellets, and leafy greens. Lack of fecal output or not eating >12 hours can be an emergency (GI stasis)."
+  },
+  {
+    "doc_id": "cat-litterbox-redflags",
+    "species": [
+      "cat"
+    ],
+    "topics": [
+      "triage",
+      "behavior"
+    ],
+    "region": [
+      "US"
+    ],
+    "risk_level": "medium",
+    "content": "Straining in the litter box with little or no urine, crying, or frequent trips can be urgent (especially male cats). Seek vet care promptly."
+  }
+]
